@@ -1,0 +1,10 @@
+{
+  "name": "baddi-hardware-ai-workflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Root wrapper for Netlify Functions deployment of Baddi Hardware & Supplies",
+  "dependencies": {
+    "serverless-http": "^3.2.0"
+  }
+}

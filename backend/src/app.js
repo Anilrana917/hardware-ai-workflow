@@ -13,17 +13,16 @@ import { createOrderStore } from './services/orderStore.js';
 import { createOrderOrchestrator } from './services/orderOrchestrator.js';
 import { createAdminAuthMiddleware } from './middleware/adminAuth.js';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-
 function loadJson(relativePath) {
-  const fullPath = path.join(__dirname, relativePath);
+  const currentDir = path.dirname(fileURLToPath(import.meta.url));
+  const fullPath = path.join(currentDir, relativePath);
   return JSON.parse(fs.readFileSync(fullPath, 'utf-8'));
 }
 
-export function createApp(configOverrides = {}) {
+export function createApp(configOverrides = {}, dataOverrides = {}) {
   const config = createConfig(configOverrides);
-  const catalog = loadJson('./data/catalog.json');
-  const initialStock = loadJson('./data/stock.json');
+  const catalog = dataOverrides.catalog || loadJson('./data/catalog.json');
+  const initialStock = dataOverrides.initialStock || loadJson('./data/stock.json');
 
   const logger = createLogger(config.logging);
   const costTracker = createCostTracker(config);
@@ -48,6 +47,20 @@ export function createApp(configOverrides = {}) {
   const app = express();
   app.use(cors());
   app.use(express.json());
+
+  // Normalize Netlify Functions proxy paths to /api/*
+  app.use((req, _res, next) => {
+    const fnPrefix = '/.netlify/functions/api';
+    if (req.url.startsWith(fnPrefix)) {
+      const rest = req.url.slice(fnPrefix.length) || '/';
+      req.url = rest.startsWith('/api')
+        ? rest
+        : `/api${rest.startsWith('/') ? rest : `/${rest}`}`;
+    } else if (!req.url.startsWith('/api')) {
+      req.url = `/api${req.url.startsWith('/') ? req.url : `/${req.url}`}`;
+    }
+    next();
+  });
 
   app.get('/api/health', (_req, res) => {
     res.json({
