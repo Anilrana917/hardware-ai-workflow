@@ -1,0 +1,82 @@
+[
+  {
+    "sku": "BHS-TAP-001",
+    "name": "Standard Brass Bib Tap (15mm)",
+    "category": "Plumbing",
+    "unit": "pcs",
+    "unitPrice": 320,
+    "aliases": ["tap", "taps", "bib tap", "brass tap", "brass taps", "water tap", "faucet", "faucets"]
+  },
+  {
+    "sku": "BHS-TAP-002",
+    "name": "Chrome Pillar Tap (15mm)",
+    "category": "Plumbing",
+    "unit": "pcs",
+    "unitPrice": 480,
+    "aliases": ["chrome tap", "chrome taps", "pillar tap", "pillar taps", "basin tap"]
+  },
+  {
+    "sku": "BHS-PIP-001",
+    "name": "UPVC Water Pipe (1/2 inch)",
+    "category": "Pipes",
+    "unit": "metres",
+    "unitPrice": 85,
+    "aliases": ["pipe", "pipes", "water pipe", "upvc pipe", "pvc pipe", "plastic pipe"]
+  },
+  {
+    "sku": "BHS-PIP-002",
+    "name": "GI Heavy Duty Pipe (1 inch)",
+    "category": "Pipes",
+    "unit": "metres",
+    "unitPrice": 210,
+    "aliases": ["gi pipe", "gi pipes", "iron pipe", "steel pipe", "heavy pipe"]
+  },
+  {
+    "sku": "BHS-WRN-001",
+    "name": "Adjustable Spanner Wrench (10 inch)",
+    "category": "Tools",
+    "unit": "pcs",
+    "unitPrice": 350,
+    "aliases": ["wrench", "wrenches", "adjustable wrench", "spanner", "adjustable spanner"]
+  },
+  {
+    "sku": "BHS-WRN-002",
+    "name": "Pipe Wrench Heavy Duty (14 inch)",
+    "category": "Tools",
+    "unit": "pcs",
+    "unitPrice": 540,
+    "aliases": ["pipe wrench", "heavy wrench", "monkey wrench"]
+  },
+  {
+    "sku": "BHS-ELB-001",
+    "name": "UPVC Elbow Joint (1/2 inch)",
+    "category": "Fittings",
+    "unit": "pcs",
+    "unitPrice": 25,
+    "aliases": ["elbow", "elbows", "pipe elbow", "bend", "bends", "joint", "joints"]
+  },
+  {
+    "sku": "BHS-VLV-001",
+    "name": "Brass Ball Valve (1/2 inch)",
+    "category": "Plumbing",
+    "unit": "pcs",
+    "unitPrice": 290,
+    "aliases": ["valve", "valves", "ball valve", "gate valve", "brass valve"]
+  },
+  {
+    "sku": "BHS-TPE-001",
+    "name": "PTFE Thread Seal Tape",
+    "category": "Accessories",
+    "unit": "rolls",
+    "unitPrice": 35,
+    "aliases": ["tape", "tapes", "teflon tape", "ptfe tape", "seal tape", "thread tape"]
+  },
+  {
+    "sku": "BHS-SCR-001",
+    "name": "Stainless Steel Wall Screws (Pack of 25)",
+    "category": "Fasteners",
+    "unit": "packs",
+    "unitPrice": 120,
+    "aliases": ["screw", "screws", "wall screw", "wall screws", "steel screws"]
+  }
+]

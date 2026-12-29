@@ -1,0 +1,12 @@
+[
+  { "sku": "BHS-TAP-001", "available": 42, "reserved": 0, "reorderLevel": 10, "aisle": "A1" },
+  { "sku": "BHS-TAP-002", "available": 18, "reserved": 0, "reorderLevel": 5, "aisle": "A1" },
+  { "sku": "BHS-PIP-001", "available": 150, "reserved": 0, "reorderLevel": 25, "aisle": "B2" },
+  { "sku": "BHS-PIP-002", "available": 60, "reserved": 0, "reorderLevel": 15, "aisle": "B3" },
+  { "sku": "BHS-WRN-001", "available": 24, "reserved": 0, "reorderLevel": 6, "aisle": "C1" },
+  { "sku": "BHS-WRN-002", "available": 9, "reserved": 0, "reorderLevel": 4, "aisle": "C1" },
+  { "sku": "BHS-ELB-001", "available": 200, "reserved": 0, "reorderLevel": 40, "aisle": "B4" },
+  { "sku": "BHS-VLV-001", "available": 30, "reserved": 0, "reorderLevel": 8, "aisle": "A2" },
+  { "sku": "BHS-TPE-001", "available": 110, "reserved": 0, "reorderLevel": 20, "aisle": "D1" },
+  { "sku": "BHS-SCR-001", "available": 75, "reserved": 0, "reorderLevel": 15, "aisle": "D2" }
+]
